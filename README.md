@@ -67,12 +67,3 @@ This project demonstrates:
 - Benchmark suite uses **high-resolution timers**  
 
 ---
-
-## 🔧 Build & Run
-```bash
-git clone https://github.com/yourusername/spsc-ring-buffer.git
-cd spsc-ring-buffer
-mkdir build && cd build
-cmake ..
-cmake --build .
-./ringbuffer_benchmark
